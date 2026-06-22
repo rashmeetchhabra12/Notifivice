@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+dist/
+build/
+*.egg-info/
+notification.db
+notification-test.db
